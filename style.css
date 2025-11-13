@@ -1,0 +1,158 @@
+/* Reset CSS dasar dan pengaturan font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e0e0e0;
+}
+
+/* Kontainer utama yang mensimulasikan layar ponsel */
+.invitation-container {
+    position: relative;
+    width: 100%;
+    max-width: 420px; /* Lebar umum ponsel */
+    height: 100%;
+    max-height: 850px;
+    background-image: url('background.png'); /* Ganti dengan gambar latar Anda */
+    background-size: cover;
+    background-position: center bottom;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Bingkai konten di tengah */
+.content-frame {
+    position: relative;
+    width: 85%;
+    height: 70%;
+    border: 1.5px solid rgba(224, 224, 224, 0.6);
+    border-radius: 120px 120px 10px 10px; /* Membuat lengkungan di atas */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(10, 10, 10, 0.2);
+    backdrop-filter: blur(2px);
+}
+
+/* Section/Halaman Konten */
+section {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+    visibility: hidden;
+}
+
+section.active {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* Styling Teks */
+h1, h2, h3 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #d4d4d4;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.ampersand {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.event-item {
+    margin-top: 20px;
+}
+
+/* Tombol Navigasi */
+.navigation {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    z-index: 10;
+}
+
+.navigation button {
+    padding: 10px 20px;
+    border: 1px solid #e0e0e0;
+    background-color: transparent;
+    color: #e0e0e0;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navigation button:hover {
+    background-color: #e0e0e0;
+    color: #1a1a1a;
+}
+
+/* Tombol Musik */
+.music-control {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+.music-control button {
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    background-color: transparent;
+    color: #e0e0e0;
+    cursor: pointer;
+    border-radius: 5px;
+}
